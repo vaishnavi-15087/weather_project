@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* MAIN BACKGROUND */
+.main {
+  min-height: 100vh;
+  width: 100%;
+  background-color: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+/* CARD */
+.box {
+  width: 420px;
+  background: linear-gradient(135deg, #66d4f0, #a4d7e6);
+  border-radius: 20px;
+  padding: 25px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* INPUT SECTION */
+.inp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.inp input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.inp button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  background: #fff;
+}
+
+/* WEATHER DETAILS */
+.box-main {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#country {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+#temp {
+  font-size: 60px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+#des {
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+}
+
+/* ICON */
+.box-main img {
+  width: 150px;
+  margin: 15px 0;
+}
+
+/* HUMIDITY & WIND */
+.two {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.inner {
+  text-align: center;
+}
+
+.hum, .wind {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hum img, .wind img {
+  width: 40px;
+}
+
+.inner h1 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.inner p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* ERROR MESSAGE */
+#err {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ff4d4d;
+  display: none;
+}
+
+#loader {
+  display: none;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#err {
+  display: none;
+  color: red;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 480px) {
+  .box {
+    width: 90%;
+  }
+
+  #temp {
+    font-size: 48px;
+  }
+}
+
